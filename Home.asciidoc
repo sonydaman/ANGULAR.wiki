@@ -1,0 +1,18 @@
+Welcome to the ANGULAR wiki!
+. Start Up Learning angular with bootstrap
+. Beginner Angular Js
+. Learn Angular Bootstrap Responsiveness 
+. Angular with Bootstrap Tabing
+
+. Controllers In External Files With filtering data
+. AngularJS $http With filtering data
+. HTML Forms
+. Input Validation
+. Full Template Review
+. REPEATING HTML ELEMENTS  The ng-repeat directive repeats an HTML element:
+. HTML DOM  HOW TO The ng-disabled Directive IN ANGULAR 
+. ANGULARJS APPLICATIONS HOW TO AngularJS Applications IN ANGULAR 
+. FOR EXPRESSION
+. USE INITALING HOW TO USE INITALING IN ANGULAR
+. USE MODAL bHOW TO USE MODEL IN ANGULAR 
+
